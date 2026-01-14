@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Seblak Gebrak Kotbam</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: #fff7f0;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #e63946, #ff7b00);
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+        }
+        header h1 {
+            font-size: 3em;
+            margin: 0.2em 0;
+        }
+        header p {
+            margin: 0.2em 0;
+            font-size: 1.2em;
+        }
+        .logo-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .logo-container img {
+            max-width: 250px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        h2.section-title {
+            text-align: center;
+            color: #e63946;
+            margin-bottom: 20px;
+        }
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            gap: 20px;
+        }
+        .menu-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .menu-card h3 {
+            color: #ff7b00;
+            margin-top: 0;
+        }
+        .menu-card ul {
+            padding-left: 20px;
+        }
+        .menu-card li {
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        .contact {
+            background-color: #ffe5d9;
+            text-align: center;
+            padding: 25px 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .contact p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        .contact a {
+            display: inline-block;
+            margin: 10px 15px;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+        .contact a.wa {
+            background-color: #25D366;
+        }
+        .contact a.wa:hover {
+            background-color: #1ebe5d;
+        }
+        .contact a.ig {
+            background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+        }
+        .contact a.ig:hover {
+            filter: brightness(1.1);
+        }
+        footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            font-size: 14px;
+        }
+        @media (max-width: 500px) {
+            header h1 {
+                font-size: 2em;
+            }
+            .menu {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Seblak Gebrak Kotbam</h1>
+    <p>Pedasnya Nendang, Bikin Balik Lagi!</p>
+    <p>📍 Jl. Kota Bambu Utara</p>
+</header>
+
+<div class="logo-container">
+    <img src="9e98b7fc-9b4d-4eac-9cf8-ffa3fc8a5211.jpg" alt="Logo Seblak Gebrak Kotbam" />
+</div>
+
+<section>
+    <h2 class="section-title">Menu Seblak</h2>
+    <div class="menu">
+        <div class="menu-card">
+            <h3>Seblak Hemat (5K – 10K)</h3>
+            <ul>
+                <li>Seblak Original – 5.000</li>
+                <li>Seblak Telur – 7.000</li>
+                <li>Seblak Sosis – 7.000</li>
+                <li>Seblak Ceker – 7.000</li>
+                <li>Seblak Telur Sosis – 10.000</li>
+                <li>Seblak Mie Telur – 10.000</li>
+            </ul>
+        </div>
+        <div class="menu-card">
+            <h3>Seblak Favorit (12K – 15K)</h3>
+            <ul>
+                <li>Seblak Mie Ceker – 12.000</li>
+                <li>Seblak Sayap Ayam – 12.000</li>
+                <li>Seblak Tulang Ayam – 12.000</li>
+                <li>Seblak Komplit – 15.000</li>
+                <li>Seblak Ceker Pedas Gila – 15.000</li>
+            </ul>
+        </div>
+        <div class="menu-card">
+            <h3>Seblak Premium (18K – 20K)</h3>
+            <ul>
+                <li>Seblak Komplit Jumbo – 18.000</li>
+                <li>Seblak Ayam + Ceker – 18.000</li>
+                <li>Seblak Mozarella Komplit – 20.000</li>
+                <li>Seblak Seafood – 20.000</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Pesan Online</h2>
+    <div class="contact">
+        <p>Pesan sekarang lewat WhatsApp atau DM Instagram 👇</p>
+        <a href="https://wa.me/6285846011477" class="wa" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a href="https://instagram.com/rizkyyfauzi_" class="ig" target="_blank" rel="noopener">📸 Instagram</a>
+        <p>📞 0858-4601-1477</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Seblak Gebrak Kotbam | Kota Bambu Utara
+</footer>
+
+</body>
+</html>
